@@ -1,4 +1,18 @@
-$ Firmware en C (STM32CubeIDE) : lire un capteur en I2C (température/humidité, type BME280) et envoyer les mesures au PC par UART.
-Script Python côté PC : récupérer les mesures, vérifier qu'elles restent dans des limites, générer un rapport (CSV + graphique) et signaler les anomalies.
-Git et un README propre : schéma de câblage, photos, captures d'oscilloscope, ce qui marche et ce qui reste à faire.
+# Banc de test automatisé — STM32 Nucleo + BME280
 
+Projet personnel **en cours**. Mesurer température, humidité et pression avec un
+BME280 en I2C, transmettre les trames au PC en UART, et valider automatiquement
+les mesures côté PC en Python.
+
+## État
+Démarré en décembre 2026. Version 1.0 visée pour mi-février 2027.
+
+## Matériel
+- NUCLEO-F401RE (STM32F401, Cortex-M4)
+- Capteur BME280 (I2C, 3,3 V)
+- Plaque d'essai, fils mâle-femelle
+
+## Structure
+- `firmware/` — code C embarqué
+- `pc/` — script de test Python
+- `exos/` — exercices de C
